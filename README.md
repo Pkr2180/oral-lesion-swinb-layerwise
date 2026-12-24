@@ -39,6 +39,10 @@ Python 3.11+, PyTorch, timm 1.0, scikit-learn, pandas, matplotlib. Training was 
 (`code/orallens/modal_orallens.py`). Paths in the scripts point to a local data root (`oral-cancer-data`);
 change them to where you put the datasets.
 
+## Licence
+
+Code: MIT (see `LICENSE`). The public datasets keep their own CC BY 4.0 licences.
+
 ## Citation
 
 Please cite the paper when using the code or results.
