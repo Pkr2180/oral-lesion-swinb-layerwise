@@ -1,0 +1,20 @@
+{
+  "run": "orallens__proxy__s1",
+  "model": "orallens",
+  "frozen": false,
+  "setting": "proxy",
+  "seed": 1,
+  "best_epoch": 7,
+  "epochs_run": 13,
+  "val_loss_best": 0.338650643825531,
+  "val_auroc": 0.9614987080103359,
+  "threshold_logit_90sens_val": -1.796875,
+  "test_auroc": 0.8128883774453395,
+  "test_sens": 0.8860759493670886,
+  "test_spec": 0.5757575757575758,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 6.85,
+  "n_params_trainable": 87506694
+}

@@ -1,0 +1,20 @@
+{
+  "run": "siglip2b__proxy__s2",
+  "model": "siglip2b",
+  "frozen": false,
+  "setting": "proxy",
+  "seed": 2,
+  "best_epoch": 5,
+  "epochs_run": 11,
+  "val_loss_best": 0.4225270450115204,
+  "val_auroc": 0.9691472868217055,
+  "threshold_logit_90sens_val": -4.21875,
+  "test_auroc": 0.8101841196777906,
+  "test_sens": 0.8987341772151899,
+  "test_spec": 0.5212121212121212,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 3.99,
+  "n_params_trainable": 93176833
+}

@@ -1,0 +1,20 @@
+{
+  "run": "abl_no_selfref__proxy__s1",
+  "model": "abl_no_selfref",
+  "frozen": false,
+  "setting": "proxy",
+  "seed": 1,
+  "best_epoch": 2,
+  "epochs_run": 8,
+  "val_loss_best": 0.2405671924352646,
+  "val_auroc": 0.9756589147286822,
+  "threshold_logit_90sens_val": 0.251953125,
+  "test_auroc": 0.8798810893747603,
+  "test_sens": 0.8670886075949367,
+  "test_spec": 0.6727272727272727,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 4.09,
+  "n_params_trainable": 87108868
+}

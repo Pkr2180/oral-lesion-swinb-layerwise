@@ -1,0 +1,20 @@
+{
+  "run": "v2_lens_frozen__proxy__s0",
+  "model": "v2_lens",
+  "frozen": true,
+  "setting": "proxy",
+  "seed": 0,
+  "best_epoch": 4,
+  "epochs_run": 10,
+  "val_loss_best": 0.26679253578186035,
+  "val_auroc": 0.9724547803617571,
+  "threshold_logit_90sens_val": 1.4921875,
+  "test_auroc": 0.9182968929804373,
+  "test_sens": 0.8607594936708861,
+  "test_spec": 0.8242424242424242,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 2.81,
+  "n_params_trainable": 926982
+}

@@ -1,0 +1,85 @@
+{
+  "A0": {
+    "C": 0.003,
+    "val_auroc": 0.9197310513447433,
+    "threshold_val_sens90": 0.3352348494444562
+  },
+  "internal_test": {
+    "auroc": 0.9340077071290944,
+    "sensitivity": 0.8666666666666667,
+    "specificity": 0.8583815028901735,
+    "n": 391
+  },
+  "cohort2_external_sensitivity": {
+    "all": {
+      "n": 100,
+      "flagged": 63,
+      "sensitivity": 0.63,
+      "ci95": [
+        0.5353535353535354,
+        0.7254901960784313
+      ]
+    },
+    "mild": {
+      "n": 20,
+      "flagged": 11,
+      "sensitivity": 0.55,
+      "ci95": [
+        0.35,
+        0.75
+      ]
+    },
+    "moderate": {
+      "n": 42,
+      "flagged": 28,
+      "sensitivity": 0.6666666666666666,
+      "ci95": [
+        0.5227272727272727,
+        0.7906976744186046
+      ]
+    },
+    "severe": {
+      "n": 31,
+      "flagged": 20,
+      "sensitivity": 0.6451612903225806,
+      "ci95": [
+        0.4838709677419355,
+        0.8064516129032258
+      ]
+    },
+    "SCC": {
+      "n": 7,
+      "flagged": 4,
+      "sensitivity": 0.5714285714285714,
+      "ci95": [
+        0.2857142857142857,
+        0.8571428571428571
+      ]
+    },
+    "osmf_yes": {
+      "n": 38,
+      "flagged": 24,
+      "sensitivity": 0.631578947368421,
+      "ci95": [
+        0.47368421052631576,
+        0.7894736842105263
+      ]
+    },
+    "osmf_no": {
+      "n": 62,
+      "flagged": 39,
+      "sensitivity": 0.6290322580645161,
+      "ci95": [
+        0.5081967213114754,
+        0.7419354838709677
+      ]
+    }
+  },
+  "matched_contrast_mendeley_benign_vs_cohort2_auroc": [
+    0.68,
+    0.5404635315664728,
+    0.8089014668367346
+  ],
+  "n_mendeley_benign_test": 28,
+  "caveat": "cohort 2 is all referable: only sensitivity is measurable; matched contrast mixes source and disease."
+}

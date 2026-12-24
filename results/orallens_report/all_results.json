@@ -1,0 +1,890 @@
+{
+ "n_cohort2_lesions": 100,
+ "n_patient_groups": 99,
+ "grades": {
+  "mild": 20,
+  "moderate": 42,
+  "severe": 31,
+  "SCC": 7
+ },
+ "spearman_proxy_vs_external": [
+  0.21617627216576116,
+  0.32182772574978674
+ ],
+ "rows": [
+  {
+   "key": "v2_no_selfref_frozen",
+   "label": "OralLens v2: no self-ref",
+   "group": "Proposed v2",
+   "version": "v2",
+   "proxy_seeds": [
+    0.9046221710778672,
+    0.9146528576908325,
+    0.9166858457997697,
+    0.914422708093594,
+    0.9169159953970081
+   ],
+   "proxy_mean": 0.9134599156118144,
+   "proxy_sd": 0.0045344662678944315,
+   "n_seeds": 5,
+   "int_auroc": 0.9396274887604368,
+   "int_sens": 0.9111111111111111,
+   "int_spec": 0.8265895953757225,
+   "val_auroc": 0.944718826405868,
+   "best_epoch": 3,
+   "trainable": 529156,
+   "c2": [
+    0.73,
+    0.64,
+    0.81
+   ],
+   "crop": 0.95,
+   "grades": {
+    "mild": 0.65,
+    "moderate": 0.7857142857142857,
+    "severe": 0.7419354838709677,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.9523809523809523,
+    "severe": 0.9354838709677419,
+    "SCC": 1.0
+   }
+  },
+  {
+   "key": "v2_lens_frozen",
+   "label": "OralLens v2: full (self-ref + zoom)",
+   "group": "Proposed v2",
+   "version": "v2",
+   "proxy_seeds": [
+    0.9182968929804373,
+    0.9055044112006138,
+    0.9083045646336786,
+    0.9113156885308784,
+    0.9102991944764096
+   ],
+   "proxy_mean": 0.9107441503644035,
+   "proxy_sd": 0.004265559932392442,
+   "n_seeds": 5,
+   "int_auroc": 0.9190751445086706,
+   "int_sens": 0.9111111111111111,
+   "int_spec": 0.7890173410404624,
+   "val_auroc": 0.927921760391198,
+   "best_epoch": 1,
+   "trainable": 926982,
+   "c2": [
+    0.75,
+    0.66,
+    0.83
+   ],
+   "crop": 0.95,
+   "grades": {
+    "mild": 0.65,
+    "moderate": 0.8809523809523809,
+    "severe": 0.6774193548387096,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.9761904761904762,
+    "severe": 0.9354838709677419,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "v2_neither_frozen",
+   "label": "OralLens v2: attention-MIL only (declared final)",
+   "group": "Proposed v2",
+   "version": "v2",
+   "proxy_seeds": [
+    0.9078826237054085,
+    0.9148638281549674,
+    0.9144994246260069,
+    0.9018987341772152,
+    0.908457997698504
+   ],
+   "proxy_mean": 0.9095205216724203,
+   "proxy_sd": 0.004800910546036349,
+   "n_seeds": 5,
+   "int_auroc": 0.9400449582530508,
+   "int_sens": 0.9111111111111111,
+   "int_spec": 0.7947976878612717,
+   "val_auroc": 0.943520782396088,
+   "best_epoch": 3,
+   "trainable": 264578,
+   "c2": [
+    0.72,
+    0.6362961296129613,
+    0.81
+   ],
+   "crop": 0.94,
+   "grades": {
+    "mild": 0.6,
+    "moderate": 0.8095238095238095,
+    "severe": 0.7096774193548387,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.9,
+    "moderate": 0.9523809523809523,
+    "severe": 0.9354838709677419,
+    "SCC": 1.0
+   }
+  },
+  {
+   "key": "v2_no_zoom_frozen",
+   "label": "OralLens v2: no zoom",
+   "group": "Proposed v2",
+   "version": "v2",
+   "proxy_seeds": [
+    0.9020521672420407,
+    0.8914269275028769,
+    0.8828922132719601,
+    0.8943229766014575,
+    0.8981204449558878
+   ],
+   "proxy_mean": 0.8937629459148446,
+   "proxy_sd": 0.00650603462468516,
+   "n_seeds": 5,
+   "int_auroc": 0.9476878612716764,
+   "int_sens": 0.9333333333333333,
+   "int_spec": 0.8179190751445087,
+   "val_auroc": 0.9431784841075795,
+   "best_epoch": 6,
+   "trainable": 463491,
+   "c2": [
+    0.64,
+    0.5454545454545454,
+    0.7352941176470589
+   ],
+   "crop": 0.94,
+   "grades": {
+    "mild": 0.5,
+    "moderate": 0.6666666666666666,
+    "severe": 0.7096774193548387,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.9,
+    "moderate": 0.9523809523809523,
+    "severe": 0.967741935483871,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "siglip2b_frozen",
+   "label": "SigLIP 2 ViT-B/16 frozen (linear probe)",
+   "group": "Benchmark, frozen",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8881856540084387,
+    0.8878787878787878,
+    0.8881856540084387,
+    0.8883390870732644,
+    0.8880705792098198
+   ],
+   "proxy_mean": 0.8881319524357499,
+   "proxy_sd": 0.00015266397193813017,
+   "n_seeds": 5,
+   "int_auroc": 0.944315992292871,
+   "int_sens": 0.9555555555555556,
+   "int_spec": 0.7601156069364162,
+   "val_auroc": 0.936039119804401,
+   "best_epoch": 19,
+   "trainable": 769,
+   "c2": [
+    0.73,
+    0.64,
+    0.8173295454545453
+   ],
+   "crop": 0.98,
+   "grades": {
+    "mild": 0.7,
+    "moderate": 0.7857142857142857,
+    "severe": 0.7096774193548387,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 1.0,
+    "severe": 0.967741935483871,
+    "SCC": 1.0
+   }
+  },
+  {
+   "key": "abl_no_selfref",
+   "label": "OralLens v1: no self-ref",
+   "group": "Proposed v1",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8668200997314921,
+    0.8798810893747603,
+    0.8604142692750287
+   ],
+   "proxy_mean": 0.8690384861270936,
+   "proxy_sd": 0.008100625484038082,
+   "n_seeds": 3,
+   "int_auroc": 0.9557803468208093,
+   "int_sens": 0.8444444444444444,
+   "int_spec": 0.930635838150289,
+   "val_auroc": 0.9762591687041565,
+   "best_epoch": 9,
+   "trainable": 87108868,
+   "c2": [
+    0.63,
+    0.5353535353535354,
+    0.7227722772277227
+   ],
+   "crop": 0.87,
+   "grades": {
+    "mild": 0.6,
+    "moderate": 0.6190476190476191,
+    "severe": 0.6774193548387096,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": null,
+    "moderate": null,
+    "severe": null,
+    "SCC": null
+   }
+  },
+  {
+   "key": "C4",
+   "label": "In-house C4 (frozen features, mil head)",
+   "group": "In-house (earlier)",
+   "version": "improve_v1",
+   "proxy_seeds": [
+    0.8626774069812045
+   ],
+   "proxy_mean": 0.8626774069812045,
+   "proxy_sd": 0.0,
+   "n_seeds": 1,
+   "int_auroc": 0.9303468208092486,
+   "int_sens": 0.8666666666666667,
+   "int_spec": 0.8930635838150289,
+   "val_auroc": 0.9788997555012224,
+   "best_epoch": null,
+   "trainable": null,
+   "c2": [
+    0.74,
+    0.6499116161616162,
+    0.8217821782178217
+   ],
+   "crop": 0.88,
+   "grades": {
+    "mild": 0.75,
+    "moderate": 0.7380952380952381,
+    "severe": 0.8064516129032258,
+    "SCC": 0.42857142857142855
+   },
+   "crop_grades": {
+    "mild": 0.9,
+    "moderate": 0.8809523809523809,
+    "severe": 0.9032258064516129,
+    "SCC": 0.7142857142857143
+   }
+  },
+  {
+   "key": "swinb",
+   "label": "Swin-B fine-tuned",
+   "group": "Benchmark, fine-tuned",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8560606060606061,
+    0.8758151131568853,
+    0.8451668584579978
+   ],
+   "proxy_mean": 0.8590141925584964,
+   "proxy_sd": 0.01268520487082913,
+   "n_seeds": 3,
+   "int_auroc": 0.9643866409762364,
+   "int_sens": 0.9111111111111111,
+   "int_spec": 0.8901734104046243,
+   "val_auroc": 0.9705378973105134,
+   "best_epoch": 2,
+   "trainable": 86879609,
+   "c2": [
+    0.83,
+    0.75,
+    0.9
+   ],
+   "crop": 0.9,
+   "grades": {
+    "mild": 0.75,
+    "moderate": 0.8809523809523809,
+    "severe": 0.8387096774193549,
+    "SCC": 0.7142857142857143
+   },
+   "crop_grades": {
+    "mild": 0.9,
+    "moderate": 0.9285714285714286,
+    "severe": 0.8387096774193549,
+    "SCC": 1.0
+   }
+  },
+  {
+   "key": "convnextv2b",
+   "label": "ConvNeXt V2-B fine-tuned",
+   "group": "Benchmark, fine-tuned",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8517453011123898,
+    0.8547372458764865,
+    0.8671461449942462
+   ],
+   "proxy_mean": 0.8578762306610409,
+   "proxy_sd": 0.006667654119032512,
+   "n_seeds": 3,
+   "int_auroc": 0.9745022479126526,
+   "int_sens": 0.8,
+   "int_spec": 0.9450867052023122,
+   "val_auroc": 0.9571393643031785,
+   "best_epoch": 2,
+   "trainable": 87693825,
+   "c2": [
+    0.54,
+    0.4444444444444444,
+    0.64
+   ],
+   "crop": 0.83,
+   "grades": {
+    "mild": 0.5,
+    "moderate": 0.6428571428571429,
+    "severe": 0.45161290322580644,
+    "SCC": 0.42857142857142855
+   },
+   "crop_grades": {
+    "mild": 0.85,
+    "moderate": 0.8333333333333334,
+    "severe": 0.8064516129032258,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "siglip2b",
+   "label": "SigLIP 2 ViT-B/16 fine-tuned",
+   "group": "Benchmark, fine-tuned",
+   "version": "v1",
+   "proxy_seeds": [
+    0.9049482163406215,
+    0.8502876869965478,
+    0.8101841196777906
+   ],
+   "proxy_mean": 0.8551400076716534,
+   "proxy_sd": 0.03883913203656962,
+   "n_seeds": 3,
+   "int_auroc": 0.9622671804752729,
+   "int_sens": 0.9333333333333333,
+   "int_spec": 0.8728323699421965,
+   "val_auroc": 0.9637408312958435,
+   "best_epoch": 7,
+   "trainable": 93176833,
+   "c2": [
+    0.8,
+    0.7171717171717171,
+    0.8787878787878788
+   ],
+   "crop": 0.92,
+   "grades": {
+    "mild": 0.75,
+    "moderate": 0.8809523809523809,
+    "severe": 0.7741935483870968,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.9047619047619048,
+    "severe": 0.9032258064516129,
+    "SCC": 1.0
+   }
+  },
+  {
+   "key": "C3",
+   "label": "In-house C3 (frozen features, logistic head)",
+   "group": "In-house (earlier)",
+   "version": "improve_v1",
+   "proxy_seeds": [
+    0.8533179900268508
+   ],
+   "proxy_mean": 0.8533179900268508,
+   "proxy_sd": 0.0,
+   "n_seeds": 1,
+   "int_auroc": 0.930218368657675,
+   "int_sens": 0.8,
+   "int_spec": 0.8872832369942196,
+   "val_auroc": 0.9639364303178485,
+   "best_epoch": null,
+   "trainable": null,
+   "c2": [
+    0.56,
+    0.46,
+    0.6565656565656566
+   ],
+   "crop": 0.86,
+   "grades": {
+    "mild": 0.65,
+    "moderate": 0.6428571428571429,
+    "severe": 0.41935483870967744,
+    "SCC": 0.42857142857142855
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.8809523809523809,
+    "severe": 0.8064516129032258,
+    "SCC": 0.7142857142857143
+   }
+  },
+  {
+   "key": "orallens",
+   "label": "OralLens v1: full (self-ref + zoom)",
+   "group": "Proposed v1",
+   "version": "v1",
+   "proxy_seeds": [
+    0.867836593785961,
+    0.8128883774453395,
+    0.8724204065976218
+   ],
+   "proxy_mean": 0.8510484592763073,
+   "proxy_sd": 0.027048064859711167,
+   "n_seeds": 3,
+   "int_auroc": 0.9673089274245343,
+   "int_sens": 0.7777777777777778,
+   "int_spec": 0.9479768786127167,
+   "val_auroc": 0.969755501222494,
+   "best_epoch": 2,
+   "trainable": 87506694,
+   "c2": [
+    0.68,
+    0.59,
+    0.7722772277227723
+   ],
+   "crop": 0.91,
+   "grades": {
+    "mild": 0.65,
+    "moderate": 0.7380952380952381,
+    "severe": 0.6451612903225806,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": null,
+    "moderate": null,
+    "severe": null,
+    "SCC": null
+   }
+  },
+  {
+   "key": "C2",
+   "label": "In-house C2 (frozen features, logistic head)",
+   "group": "In-house (earlier)",
+   "version": "improve_v1",
+   "proxy_seeds": [
+    0.8409666283084004
+   ],
+   "proxy_mean": 0.8409666283084004,
+   "proxy_sd": 0.0,
+   "n_seeds": 1,
+   "int_auroc": 0.9343930635838149,
+   "int_sens": 0.8444444444444444,
+   "int_spec": 0.9046242774566474,
+   "val_auroc": 0.9648166259168703,
+   "best_epoch": null,
+   "trainable": null,
+   "c2": [
+    0.55,
+    0.45454545454545453,
+    0.6470588235294118
+   ],
+   "crop": 0.9,
+   "grades": {
+    "mild": 0.5,
+    "moderate": 0.6428571428571429,
+    "severe": 0.4838709677419355,
+    "SCC": 0.42857142857142855
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.9285714285714286,
+    "severe": 0.8387096774193549,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "dinov2b_cls_frozen",
+   "label": "DINOv2-B frozen (linear probe)",
+   "group": "Benchmark, frozen",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8386459532029152,
+    0.8429612581511317,
+    0.8270809359416954
+   ],
+   "proxy_mean": 0.836229382431914,
+   "proxy_sd": 0.00670452678356553,
+   "n_seeds": 3,
+   "int_auroc": 0.9184328837508028,
+   "int_sens": 0.8666666666666667,
+   "int_spec": 0.8063583815028902,
+   "val_auroc": 0.9300244498777506,
+   "best_epoch": 8,
+   "trainable": 769,
+   "c2": [
+    0.72,
+    0.63,
+    0.8040255496137844
+   ],
+   "crop": 0.93,
+   "grades": {
+    "mild": 0.7,
+    "moderate": 0.8095238095238095,
+    "severe": 0.6129032258064516,
+    "SCC": 0.7142857142857143
+   },
+   "crop_grades": {
+    "mild": null,
+    "moderate": null,
+    "severe": null,
+    "SCC": null
+   }
+  },
+  {
+   "key": "abl_no_zoom",
+   "label": "OralLens v1: no zoom",
+   "group": "Proposed v1",
+   "version": "v1",
+   "proxy_seeds": [
+    0.815765247410817,
+    0.8531070195627157,
+    0.8344649021864211
+   ],
+   "proxy_mean": 0.8344457230533179,
+   "proxy_sd": 0.015244720676143146,
+   "n_seeds": 3,
+   "int_auroc": 0.9630057803468208,
+   "int_sens": 0.8,
+   "int_spec": 0.9508670520231214,
+   "val_auroc": 0.9721026894865527,
+   "best_epoch": 2,
+   "trainable": 87043203,
+   "c2": [
+    0.62,
+    0.5252525252525253,
+    0.7171717171717171
+   ],
+   "crop": 0.85,
+   "grades": {
+    "mild": 0.6,
+    "moderate": 0.6904761904761905,
+    "severe": 0.5483870967741935,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": null,
+    "moderate": null,
+    "severe": null,
+    "SCC": null
+   }
+  },
+  {
+   "key": "abl_neither",
+   "label": "OralLens v1: attention-MIL only (declared final)",
+   "group": "Proposed v1",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8290372075182202,
+    0.8423475258918297,
+    0.8178749520521672
+   ],
+   "proxy_mean": 0.8297532284874056,
+   "proxy_sd": 0.010003707049744723,
+   "n_seeds": 3,
+   "int_auroc": 0.9645472061657033,
+   "int_sens": 0.7777777777777778,
+   "int_spec": 0.9335260115606936,
+   "val_auroc": 0.9696088019559903,
+   "best_epoch": 2,
+   "trainable": 86844290,
+   "c2": [
+    0.48,
+    0.38235294117647056,
+    0.5757575757575758
+   ],
+   "crop": 0.87,
+   "grades": {
+    "mild": 0.55,
+    "moderate": 0.5,
+    "severe": 0.3870967741935484,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": null,
+    "moderate": null,
+    "severe": null,
+    "SCC": null
+   }
+  },
+  {
+   "key": "C0",
+   "label": "In-house C0 (frozen features, logistic head)",
+   "group": "In-house (earlier)",
+   "version": "improve_v1",
+   "proxy_seeds": [
+    0.8284618335251246
+   ],
+   "proxy_mean": 0.8284618335251246,
+   "proxy_sd": 0.0,
+   "n_seeds": 1,
+   "int_auroc": 0.9421001926782273,
+   "int_sens": 0.8444444444444444,
+   "int_spec": 0.8323699421965318,
+   "val_auroc": 0.9319070904645477,
+   "best_epoch": null,
+   "trainable": null,
+   "c2": [
+    0.57,
+    0.47058823529411764,
+    0.6666666666666666
+   ],
+   "crop": 0.91,
+   "grades": {
+    "mild": 0.5,
+    "moderate": 0.6666666666666666,
+    "severe": 0.4838709677419355,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.9285714285714286,
+    "severe": 0.9032258064516129,
+    "SCC": 0.7142857142857143
+   }
+  },
+  {
+   "key": "swinb_frozen",
+   "label": "Swin-B frozen (linear probe)",
+   "group": "Benchmark, frozen",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8272919064058305,
+    0.8248753356348293,
+    0.8135980053701573
+   ],
+   "proxy_mean": 0.8219217491369392,
+   "proxy_sd": 0.005967885515774859,
+   "n_seeds": 3,
+   "int_auroc": 0.9447976878612717,
+   "int_sens": 0.9333333333333333,
+   "int_spec": 0.8439306358381503,
+   "val_auroc": 0.9416870415647922,
+   "best_epoch": 11,
+   "trainable": 1025,
+   "c2": [
+    0.62,
+    0.5252525252525253,
+    0.7171717171717171
+   ],
+   "crop": 0.89,
+   "grades": {
+    "mild": 0.55,
+    "moderate": 0.7142857142857143,
+    "severe": 0.5483870967741935,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.85,
+    "moderate": 0.9285714285714286,
+    "severe": 0.8709677419354839,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "C1",
+   "label": "In-house C1 (frozen features, mil head)",
+   "group": "In-house (earlier)",
+   "version": "improve_v1",
+   "proxy_seeds": [
+    0.8212121212121212
+   ],
+   "proxy_mean": 0.8212121212121212,
+   "proxy_sd": 0.0,
+   "n_seeds": 1,
+   "int_auroc": 0.9470134874759153,
+   "int_sens": 0.9555555555555556,
+   "int_spec": 0.8554913294797688,
+   "val_auroc": 0.9562836185819071,
+   "best_epoch": null,
+   "trainable": null,
+   "c2": [
+    0.84,
+    0.767602495543672,
+    0.91
+   ],
+   "crop": 0.95,
+   "grades": {
+    "mild": 0.85,
+    "moderate": 0.8333333333333334,
+    "severe": 0.8387096774193549,
+    "SCC": 0.8571428571428571
+   },
+   "crop_grades": {
+    "mild": 0.95,
+    "moderate": 0.9523809523809523,
+    "severe": 0.9354838709677419,
+    "SCC": 1.0
+   }
+  },
+  {
+   "key": "convnextv2b_frozen",
+   "label": "ConvNeXt V2-B frozen (linear probe)",
+   "group": "Benchmark, frozen",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8063099347909475,
+    0.8005561948599923,
+    0.8159378596087457
+   ],
+   "proxy_mean": 0.8076013297532286,
+   "proxy_sd": 0.006345585253923337,
+   "n_seeds": 3,
+   "int_auroc": 0.9557482337829158,
+   "int_sens": 0.8888888888888888,
+   "int_spec": 0.869942196531792,
+   "val_auroc": 0.9432273838630807,
+   "best_epoch": 10,
+   "trainable": 1025,
+   "c2": [
+    0.47,
+    0.37373737373737376,
+    0.57
+   ],
+   "crop": 0.89,
+   "grades": {
+    "mild": 0.4,
+    "moderate": 0.5714285714285714,
+    "severe": 0.3225806451612903,
+    "SCC": 0.7142857142857143
+   },
+   "crop_grades": {
+    "mild": 0.8,
+    "moderate": 0.9523809523809523,
+    "severe": 0.8709677419354839,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "dinov2b_cls",
+   "label": "DINOv2-B fine-tuned",
+   "group": "Benchmark, fine-tuned",
+   "version": "v1",
+   "proxy_seeds": [
+    0.8267548906789413,
+    0.8038166474875337,
+    0.762945914844649
+   ],
+   "proxy_mean": 0.797839151003708,
+   "proxy_sd": 0.026390581620670837,
+   "n_seeds": 3,
+   "int_auroc": 0.9579640333975594,
+   "int_sens": 0.8222222222222222,
+   "int_spec": 0.9219653179190751,
+   "val_auroc": 0.9800244498777507,
+   "best_epoch": 7,
+   "trainable": 85971457,
+   "c2": [
+    0.74,
+    0.65,
+    0.8200445544554452
+   ],
+   "crop": 0.86,
+   "grades": {
+    "mild": 0.65,
+    "moderate": 0.7619047619047619,
+    "severe": 0.7741935483870968,
+    "SCC": 0.7142857142857143
+   },
+   "crop_grades": {
+    "mild": 0.9,
+    "moderate": 0.8809523809523809,
+    "severe": 0.8064516129032258,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "effnetv2s",
+   "label": "EfficientNetV2-S fine-tuned",
+   "group": "Benchmark, fine-tuned",
+   "version": "v1",
+   "proxy_seeds": [
+    0.7543153049482164,
+    0.7589566551591866,
+    0.7401227464518604
+   ],
+   "proxy_mean": 0.7511315688530877,
+   "proxy_sd": 0.008011706474134938,
+   "n_seeds": 3,
+   "int_auroc": 0.936062941554271,
+   "int_sens": 0.9555555555555556,
+   "int_spec": 0.8034682080924855,
+   "val_auroc": 0.9165525672371639,
+   "best_epoch": 3,
+   "trainable": 20178769,
+   "c2": [
+    0.56,
+    0.4607647058823529,
+    0.6565656565656566
+   ],
+   "crop": 0.87,
+   "grades": {
+    "mild": 0.55,
+    "moderate": 0.5714285714285714,
+    "severe": 0.5483870967741935,
+    "SCC": 0.5714285714285714
+   },
+   "crop_grades": {
+    "mild": 0.8,
+    "moderate": 0.9285714285714286,
+    "severe": 0.8387096774193549,
+    "SCC": 0.8571428571428571
+   }
+  },
+  {
+   "key": "effnetv2s_frozen",
+   "label": "EfficientNetV2-S frozen (linear probe)",
+   "group": "Benchmark, frozen",
+   "version": "v1",
+   "proxy_seeds": [
+    0.6682968929804373,
+    0.6020329881089375,
+    0.6715381664748753
+   ],
+   "proxy_mean": 0.6472893491880832,
+   "proxy_sd": 0.032028426197790394,
+   "n_seeds": 3,
+   "int_auroc": 0.8774887604367373,
+   "int_sens": 0.9333333333333333,
+   "int_spec": 0.5664739884393064,
+   "val_auroc": 0.882958435207824,
+   "best_epoch": 21,
+   "trainable": 1281,
+   "c2": [
+    0.78,
+    0.6969474153297683,
+    0.86
+   ],
+   "crop": 0.9,
+   "grades": {
+    "mild": 0.8,
+    "moderate": 0.8333333333333334,
+    "severe": 0.6774193548387096,
+    "SCC": 0.8571428571428571
+   },
+   "crop_grades": {
+    "mild": 0.9,
+    "moderate": 0.8809523809523809,
+    "severe": 0.9032258064516129,
+    "SCC": 1.0
+   }
+  }
+ ]
+}

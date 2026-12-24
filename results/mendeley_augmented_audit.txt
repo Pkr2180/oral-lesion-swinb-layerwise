@@ -1,0 +1,12 @@
+Dataset: mendeley_augmented
+Root: F:/oral-cancer-data/public_datasets/Mendeley_Oral_Images/extracted/Oral Images Dataset/augmented_data
+Readable images: 2270
+Unreadable images: 0
+Non-image files by extension: {}
+Exact-duplicate groups (same bytes): 0 covering 0 files
+Near-duplicate groups (same 64-bit dHash, different bytes): 0 covering 0 files
+Duplicate groups spanning different top-level folders: 0
+
+Images per folder:
+    1155  augmented_benign
+    1115  augmented_malignant

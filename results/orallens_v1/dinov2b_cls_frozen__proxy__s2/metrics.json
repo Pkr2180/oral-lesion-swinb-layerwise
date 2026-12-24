@@ -1,0 +1,20 @@
+{
+  "run": "dinov2b_cls_frozen__proxy__s2",
+  "model": "dinov2b_cls",
+  "frozen": true,
+  "setting": "proxy",
+  "seed": 2,
+  "best_epoch": 3,
+  "epochs_run": 9,
+  "val_loss_best": 0.3975611627101898,
+  "val_auroc": 0.9044444444444444,
+  "threshold_logit_90sens_val": -0.919921875,
+  "test_auroc": 0.8270809359416954,
+  "test_sens": 0.9050632911392406,
+  "test_spec": 0.46060606060606063,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 1.29,
+  "n_params_trainable": 769
+}

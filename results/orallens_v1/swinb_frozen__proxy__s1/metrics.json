@@ -1,0 +1,20 @@
+{
+  "run": "swinb_frozen__proxy__s1",
+  "model": "swinb",
+  "frozen": true,
+  "setting": "proxy",
+  "seed": 1,
+  "best_epoch": 8,
+  "epochs_run": 14,
+  "val_loss_best": 0.27851438522338867,
+  "val_auroc": 0.955297157622739,
+  "threshold_logit_90sens_val": 0.0740966796875,
+  "test_auroc": 0.8248753356348293,
+  "test_sens": 0.7848101265822784,
+  "test_spec": 0.6848484848484848,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 4.07,
+  "n_params_trainable": 1025
+}

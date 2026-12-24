@@ -1,0 +1,8 @@
+checkpoint,mild,mild_n,moderate,moderate_n,severe,severe_n,scc,scc_n,total,total_n
+swinb__full__s0__whole,15,20,37,42,26,31,5,7,83,100
+v3_swin_gate__full__s0__B_confirm__whole,13,20,32,42,24,31,3,7,72,100
+v3_swin_mil__full__s0__B_mil__whole,14,20,34,42,23,31,4,7,75,100
+swinb__full__s0__Bctrl_auroc__whole,12,20,32,42,20,31,4,7,68,100
+swinb__full__s0__marked_crop,18,20,39,42,26,31,7,7,90,100
+v2_neither_frozen__full__s0__marked_crop,18,20,40,42,29,31,7,7,94,100
+v2_neither_frozen__full__s0__whole,12,20,34,42,22,31,4,7,72,100

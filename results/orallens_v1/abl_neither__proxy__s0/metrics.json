@@ -1,0 +1,20 @@
+{
+  "run": "abl_neither__proxy__s0",
+  "model": "abl_neither",
+  "frozen": false,
+  "setting": "proxy",
+  "seed": 0,
+  "best_epoch": 1,
+  "epochs_run": 7,
+  "val_loss_best": 0.3420729339122772,
+  "val_auroc": 0.9643927648578812,
+  "threshold_logit_90sens_val": -2.53125,
+  "test_auroc": 0.8290372075182202,
+  "test_sens": 0.810126582278481,
+  "test_spec": 0.696969696969697,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 2.51,
+  "n_params_trainable": 86844290
+}

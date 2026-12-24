@@ -1,0 +1,9 @@
+{
+  "run": "v3_swin_gate__proxy__s0__A_lr2e-5_zf0.50",
+  "test_auroc": 0.8736478711162255,
+  "test_sens": 0.8860759493670886,
+  "test_spec": 0.7212121212121212,
+  "val_auroc": 0.9844444444444443,
+  "threshold_logit_90sens_val": 0.10498046875,
+  "n_test": 323
+}

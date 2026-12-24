@@ -1,0 +1,20 @@
+{
+  "run": "effnetv2s__proxy__s2",
+  "model": "effnetv2s",
+  "frozen": false,
+  "setting": "proxy",
+  "seed": 2,
+  "best_epoch": 1,
+  "epochs_run": 7,
+  "val_loss_best": 1.6453801393508911,
+  "val_auroc": 0.8227906976744187,
+  "threshold_logit_90sens_val": -8.1875,
+  "test_auroc": 0.7401227464518604,
+  "test_sens": 0.9493670886075949,
+  "test_spec": 0.2727272727272727,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 1.75,
+  "n_params_trainable": 20178769
+}

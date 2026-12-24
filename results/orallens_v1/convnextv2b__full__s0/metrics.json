@@ -1,0 +1,20 @@
+{
+  "run": "convnextv2b__full__s0",
+  "model": "convnextv2b",
+  "frozen": false,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 2,
+  "epochs_run": 8,
+  "val_loss_best": 0.44900697469711304,
+  "val_auroc": 0.9571393643031785,
+  "threshold_logit_90sens_val": 2.1796875,
+  "test_auroc": 0.9745022479126526,
+  "test_sens": 0.8,
+  "test_spec": 0.9450867052023122,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 8.71,
+  "n_params_trainable": 87693825
+}

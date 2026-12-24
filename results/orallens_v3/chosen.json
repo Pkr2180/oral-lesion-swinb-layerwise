@@ -1,0 +1,21 @@
+{
+  "run": "v3_swin_gate__proxy__s0__A_lr2e-5_zf0.50",
+  "lr_body": 2e-05,
+  "zoom_frac": 0.5,
+  "best_epoch": 15,
+  "best_val_auroc_nontta": 0.98501,
+  "val_auroc": 0.9839793281653747,
+  "batch_size": 8,
+  "n_within_1e-4": 1,
+  "stage_a_val_auroc_nontta": {
+    "A_lr1e-5_zf0.30": 0.97804,
+    "A_lr1e-5_zf0.40": 0.96982,
+    "A_lr1e-5_zf0.50": 0.97659,
+    "A_lr2e-5_zf0.30": 0.98041,
+    "A_lr2e-5_zf0.40": 0.97742,
+    "A_lr2e-5_zf0.50": 0.98501,
+    "A_lr5e-5_zf0.30": 0.9663,
+    "A_lr5e-5_zf0.40": 0.98176,
+    "A_lr5e-5_zf0.50": 0.97674
+  }
+}

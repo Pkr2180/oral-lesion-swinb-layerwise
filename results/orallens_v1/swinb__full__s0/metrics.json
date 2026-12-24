@@ -1,0 +1,20 @@
+{
+  "run": "swinb__full__s0",
+  "model": "swinb",
+  "frozen": false,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 2,
+  "epochs_run": 8,
+  "val_loss_best": 0.41181978583335876,
+  "val_auroc": 0.9705378973105134,
+  "threshold_logit_90sens_val": -2.890625,
+  "test_auroc": 0.9643866409762364,
+  "test_sens": 0.9111111111111111,
+  "test_spec": 0.8901734104046243,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 6.32,
+  "n_params_trainable": 86879609
+}

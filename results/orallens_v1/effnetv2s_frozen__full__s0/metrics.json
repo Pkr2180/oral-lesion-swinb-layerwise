@@ -1,0 +1,20 @@
+{
+  "run": "effnetv2s_frozen__full__s0",
+  "model": "effnetv2s",
+  "frozen": true,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 21,
+  "epochs_run": 27,
+  "val_loss_best": 0.9080688953399658,
+  "val_auroc": 0.882958435207824,
+  "threshold_logit_90sens_val": -3.765625,
+  "test_auroc": 0.8774887604367373,
+  "test_sens": 0.9333333333333333,
+  "test_spec": 0.5664739884393064,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 2.94,
+  "n_params_trainable": 1281
+}

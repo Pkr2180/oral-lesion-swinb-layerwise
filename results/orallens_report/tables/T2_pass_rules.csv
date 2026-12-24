@@ -1,0 +1,7 @@
+Rule,Criterion (fixed before training),v1 (DINOv2-B fine-tuned),v2 (SigLIP 2 frozen)
+(a) keep self-reference,removing it lowers proxy AUROC by >= 0.02,-0.018 -> dropped,-0.003 -> dropped
+(a) keep zoom,removing it lowers proxy AUROC by >= 0.02,+0.017 -> dropped,+0.017 -> dropped
+Declared final model,full model minus failed parts,attention-MIL only,attention-MIL only
+(b-i) proxy AUROC,>= best comparator - 0.01,0.830 vs 0.888 (SigLIP 2 frozen) -> FAIL,0.910 vs 0.888 (SigLIP 2 frozen) -> pass
+(b-ii) cohort 2 whole-photo sensitivity,>= 84% (in-house C1),48% -> FAIL,72% -> FAIL
+Overall,both (b-i) and (b-ii),FAIL,FAIL

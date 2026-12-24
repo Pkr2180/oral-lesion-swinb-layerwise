@@ -1,0 +1,12 @@
+Dataset: mendeley_original
+Root: F:/oral-cancer-data/public_datasets/Mendeley_Oral_Images/extracted/Oral Images Dataset/original_data
+Readable images: 323
+Unreadable images: 0
+Non-image files by extension: {}
+Exact-duplicate groups (same bytes): 0 covering 0 files
+Near-duplicate groups (same 64-bit dHash, different bytes): 0 covering 0 files
+Duplicate groups spanning different top-level folders: 0
+
+Images per folder:
+     165  benign_lesions
+     158  malignant_lesions

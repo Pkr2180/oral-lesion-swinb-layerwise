@@ -1,0 +1,20 @@
+{
+  "run": "dinov2b_cls__full__s0",
+  "model": "dinov2b_cls",
+  "frozen": false,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 7,
+  "epochs_run": 13,
+  "val_loss_best": 0.39535558223724365,
+  "val_auroc": 0.9800244498777507,
+  "threshold_logit_90sens_val": 2.32421875,
+  "test_auroc": 0.9579640333975594,
+  "test_sens": 0.8222222222222222,
+  "test_spec": 0.9219653179190751,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 5.1,
+  "n_params_trainable": 85971457
+}

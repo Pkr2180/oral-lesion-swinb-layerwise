@@ -1,0 +1,24 @@
+Model,mild (n=20),moderate (n=42),severe (n=31),SCC (n=7),All (n=100)
+OralLens v2: no self-ref,65%,79%,74%,57%,73%
+OralLens v2: full (self-ref + zoom),65%,88%,68%,57%,75%
+OralLens v2: attention-MIL only (declared final),60%,81%,71%,57%,72%
+OralLens v2: no zoom,50%,67%,71%,57%,64%
+SigLIP 2 ViT-B/16 frozen (linear probe),70%,79%,71%,57%,73%
+OralLens v1: no self-ref,60%,62%,68%,57%,63%
+"In-house C4 (frozen features, mil head)",75%,74%,81%,43%,74%
+Swin-B fine-tuned,75%,88%,84%,71%,83%
+ConvNeXt V2-B fine-tuned,50%,64%,45%,43%,54%
+SigLIP 2 ViT-B/16 fine-tuned,75%,88%,77%,57%,80%
+"In-house C3 (frozen features, logistic head)",65%,64%,42%,43%,56%
+OralLens v1: full (self-ref + zoom),65%,74%,65%,57%,68%
+"In-house C2 (frozen features, logistic head)",50%,64%,48%,43%,55%
+DINOv2-B frozen (linear probe),70%,81%,61%,71%,72%
+OralLens v1: no zoom,60%,69%,55%,57%,62%
+OralLens v1: attention-MIL only (declared final),55%,50%,39%,57%,48%
+"In-house C0 (frozen features, logistic head)",50%,67%,48%,57%,57%
+Swin-B frozen (linear probe),55%,71%,55%,57%,62%
+"In-house C1 (frozen features, mil head)",85%,83%,84%,86%,84%
+ConvNeXt V2-B frozen (linear probe),40%,57%,32%,71%,47%
+DINOv2-B fine-tuned,65%,76%,77%,71%,74%
+EfficientNetV2-S fine-tuned,55%,57%,55%,57%,56%
+EfficientNetV2-S frozen (linear probe),80%,83%,68%,86%,78%

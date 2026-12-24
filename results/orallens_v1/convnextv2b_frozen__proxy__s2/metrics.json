@@ -1,0 +1,20 @@
+{
+  "run": "convnextv2b_frozen__proxy__s2",
+  "model": "convnextv2b",
+  "frozen": true,
+  "setting": "proxy",
+  "seed": 2,
+  "best_epoch": 9,
+  "epochs_run": 15,
+  "val_loss_best": 0.2608806788921356,
+  "val_auroc": 0.9523514211886305,
+  "threshold_logit_90sens_val": 0.210205078125,
+  "test_auroc": 0.8159378596087457,
+  "test_sens": 0.8037974683544303,
+  "test_spec": 0.6787878787878788,
+  "n_train": 1718,
+  "n_val": 412,
+  "n_test": 323,
+  "minutes": 4.71,
+  "n_params_trainable": 1025
+}

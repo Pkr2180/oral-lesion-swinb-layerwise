@@ -1,0 +1,20 @@
+{
+  "run": "siglip2b__full__s0",
+  "model": "siglip2b",
+  "frozen": false,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 7,
+  "epochs_run": 13,
+  "val_loss_best": 0.4832850694656372,
+  "val_auroc": 0.9637408312958435,
+  "threshold_logit_90sens_val": -3.328125,
+  "test_auroc": 0.9622671804752729,
+  "test_sens": 0.9333333333333333,
+  "test_spec": 0.8728323699421965,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 5.2,
+  "n_params_trainable": 93176833
+}

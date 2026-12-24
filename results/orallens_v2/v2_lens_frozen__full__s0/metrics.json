@@ -1,0 +1,20 @@
+{
+  "run": "v2_lens_frozen__full__s0",
+  "model": "v2_lens",
+  "frozen": true,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 1,
+  "epochs_run": 7,
+  "val_loss_best": 0.3874315917491913,
+  "val_auroc": 0.927921760391198,
+  "threshold_logit_90sens_val": -0.794921875,
+  "test_auroc": 0.9190751445086706,
+  "test_sens": 0.9111111111111111,
+  "test_spec": 0.7890173410404624,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 2.24,
+  "n_params_trainable": 926982
+}

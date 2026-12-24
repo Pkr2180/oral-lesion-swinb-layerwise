@@ -1,0 +1,14 @@
+*.docx
+*.doc
+*.dotx
+*.pt
+manuscript/build_ms.py
+manuscript/build_v6.py
+*.jpg
+*.jpeg
+*.heic
+*.tif
+*.tiff
+*.pdf
+manuscript/
+patient_images/

@@ -1,0 +1,19 @@
+{
+ "full_photo": {
+  "sens": [
+   0.72,
+   0.63,
+   0.8040255496137844
+  ],
+  "mild": 0.7,
+  "moderate": 0.8095238095238095,
+  "severe": 0.6129032258064516,
+  "SCC": 0.7142857142857143
+ },
+ "lesion_crop": {
+  "sens": [
+   0.93
+  ],
+  "note": "backfilled from log; crop CI and grades not saved"
+ }
+}

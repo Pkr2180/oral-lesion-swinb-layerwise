@@ -1,0 +1,24 @@
+Model,Group,Proxy AUROC mean,Proxy AUROC SD,Seeds,Internal test AUROC,Internal sensitivity,Internal specificity,Cohort 2 whole-photo sensitivity,95% CI low,95% CI high,Cohort 2 lesion-crop sensitivity,Kept epoch (full),Trainable parameters
+OralLens v2: no self-ref,Proposed v2,0.913,0.005,5,0.940,0.911,0.827,0.730,0.640,0.810,0.950,3,529156
+OralLens v2: full (self-ref + zoom),Proposed v2,0.911,0.004,5,0.919,0.911,0.789,0.750,0.660,0.830,0.950,1,926982
+OralLens v2: attention-MIL only (declared final),Proposed v2,0.910,0.005,5,0.940,0.911,0.795,0.720,0.636,0.810,0.940,3,264578
+OralLens v2: no zoom,Proposed v2,0.894,0.007,5,0.948,0.933,0.818,0.640,0.545,0.735,0.940,6,463491
+SigLIP 2 ViT-B/16 frozen (linear probe),"Benchmark, frozen",0.888,0.000,5,0.944,0.956,0.760,0.730,0.640,0.817,0.980,19,769
+OralLens v1: no self-ref,Proposed v1,0.869,0.008,3,0.956,0.844,0.931,0.630,0.535,0.723,0.870,9,87108868
+"In-house C4 (frozen features, mil head)",In-house (earlier),0.863,0.000,1,0.930,0.867,0.893,0.740,0.650,0.822,0.880,,
+Swin-B fine-tuned,"Benchmark, fine-tuned",0.859,0.013,3,0.964,0.911,0.890,0.830,0.750,0.900,0.900,2,86879609
+ConvNeXt V2-B fine-tuned,"Benchmark, fine-tuned",0.858,0.007,3,0.975,0.800,0.945,0.540,0.444,0.640,0.830,2,87693825
+SigLIP 2 ViT-B/16 fine-tuned,"Benchmark, fine-tuned",0.855,0.039,3,0.962,0.933,0.873,0.800,0.717,0.879,0.920,7,93176833
+"In-house C3 (frozen features, logistic head)",In-house (earlier),0.853,0.000,1,0.930,0.800,0.887,0.560,0.460,0.657,0.860,,
+OralLens v1: full (self-ref + zoom),Proposed v1,0.851,0.027,3,0.967,0.778,0.948,0.680,0.590,0.772,0.910,2,87506694
+"In-house C2 (frozen features, logistic head)",In-house (earlier),0.841,0.000,1,0.934,0.844,0.905,0.550,0.455,0.647,0.900,,
+DINOv2-B frozen (linear probe),"Benchmark, frozen",0.836,0.007,3,0.918,0.867,0.806,0.720,0.630,0.804,0.930,8,769
+OralLens v1: no zoom,Proposed v1,0.834,0.015,3,0.963,0.800,0.951,0.620,0.525,0.717,0.850,2,87043203
+OralLens v1: attention-MIL only (declared final),Proposed v1,0.830,0.010,3,0.965,0.778,0.934,0.480,0.382,0.576,0.870,2,86844290
+"In-house C0 (frozen features, logistic head)",In-house (earlier),0.828,0.000,1,0.942,0.844,0.832,0.570,0.471,0.667,0.910,,
+Swin-B frozen (linear probe),"Benchmark, frozen",0.822,0.006,3,0.945,0.933,0.844,0.620,0.525,0.717,0.890,11,1025
+"In-house C1 (frozen features, mil head)",In-house (earlier),0.821,0.000,1,0.947,0.956,0.855,0.840,0.768,0.910,0.950,,
+ConvNeXt V2-B frozen (linear probe),"Benchmark, frozen",0.808,0.006,3,0.956,0.889,0.870,0.470,0.374,0.570,0.890,10,1025
+DINOv2-B fine-tuned,"Benchmark, fine-tuned",0.798,0.026,3,0.958,0.822,0.922,0.740,0.650,0.820,0.860,7,85971457
+EfficientNetV2-S fine-tuned,"Benchmark, fine-tuned",0.751,0.008,3,0.936,0.956,0.803,0.560,0.461,0.657,0.870,3,20178769
+EfficientNetV2-S frozen (linear probe),"Benchmark, frozen",0.647,0.032,3,0.877,0.933,0.566,0.780,0.697,0.860,0.900,21,1281

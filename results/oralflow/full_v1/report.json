@@ -1,0 +1,36 @@
+{
+  "settings": {
+    "data": "/data/oralflow_data.npz",
+    "out": "/data/runs/full_v1",
+    "d": 64,
+    "lr": 0.001,
+    "batch": 256,
+    "adapter_epochs": 60,
+    "adv": 1.0,
+    "vrex": 1.0,
+    "flow_steps": 3000,
+    "pair_batch": 128,
+    "sigma": 0.1,
+    "ctx_drop": 0.3,
+    "ctx_cost": 0.5,
+    "ensemble": 3,
+    "folds": 5,
+    "gate": 0.65,
+    "force": false,
+    "skip_v1": false,
+    "seed": 42
+  },
+  "device": "cuda",
+  "V3_source_probe": {
+    "adapted_macro_auroc": 0.8560202910148712,
+    "raw_features_macro_auroc": 0.9462739656466757,
+    "n": {
+      "SMART-OM": 150,
+      "MENDELEY": 260,
+      "COHORT2": 7
+    },
+    "gate": 0.65,
+    "gate_passed": false
+  },
+  "stopped": "gate failed: source shortcut not removed; flow not trained (pre-specified rule a)"
+}

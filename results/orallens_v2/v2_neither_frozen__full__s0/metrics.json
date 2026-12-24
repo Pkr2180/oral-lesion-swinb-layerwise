@@ -1,0 +1,20 @@
+{
+  "run": "v2_neither_frozen__full__s0",
+  "model": "v2_neither",
+  "frozen": true,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 3,
+  "epochs_run": 9,
+  "val_loss_best": 0.347663938999176,
+  "val_auroc": 0.943520782396088,
+  "threshold_logit_90sens_val": -0.6533203125,
+  "test_auroc": 0.9400449582530508,
+  "test_sens": 0.9111111111111111,
+  "test_spec": 0.7947976878612717,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 1.56,
+  "n_params_trainable": 264578
+}

@@ -1,0 +1,20 @@
+{
+  "run": "v2_no_zoom_frozen__full__s0",
+  "model": "v2_no_zoom",
+  "frozen": true,
+  "setting": "full",
+  "seed": 0,
+  "best_epoch": 6,
+  "epochs_run": 12,
+  "val_loss_best": 0.4425443708896637,
+  "val_auroc": 0.9431784841075795,
+  "threshold_logit_90sens_val": -0.87109375,
+  "test_auroc": 0.9476878612716764,
+  "test_sens": 0.9333333333333333,
+  "test_spec": 0.8179190751445087,
+  "n_train": 1942,
+  "n_val": 459,
+  "n_test": 391,
+  "minutes": 2.09,
+  "n_params_trainable": 463491
+}

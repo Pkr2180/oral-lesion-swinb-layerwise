@@ -1,0 +1,62 @@
+[
+ {
+  "group": "True positive: OPMD (SMART-OM)",
+  "n_group": 17,
+  "image_id": "public_datasets/SMART-OM/extracted/SMART-OM/03. OPMD/01. Unannotated/03. Left buccal mucosa/SMITA00291_R_LB.jpeg",
+  "saved_logit": 2.1640625,
+  "recomputed_logit": 2.1971,
+  "flagged": true,
+  "label": "OPMD",
+  "source": "SMART-OM"
+ },
+ {
+  "group": "True positive: carcinoma (Mendeley)",
+  "n_group": 22,
+  "image_id": "public_datasets/Mendeley_Oral_Images/extracted/Oral Images Dataset/original_data/malignant_lesions/148.jpg",
+  "saved_logit": 3.5625,
+  "recomputed_logit": 3.3816,
+  "flagged": true,
+  "label": "carcinoma",
+  "source": "Mendeley"
+ },
+ {
+  "group": "False negative (referable, missed)",
+  "n_group": 4,
+  "image_id": "public_datasets/Mendeley_Oral_Images/extracted/Oral Images Dataset/original_data/malignant_lesions/144.jpg",
+  "saved_logit": -6.0625,
+  "recomputed_logit": -6.2484,
+  "flagged": false,
+  "label": "carcinoma",
+  "source": "Mendeley"
+ },
+ {
+  "group": "False positive (benign or normal, flagged)",
+  "n_group": 38,
+  "image_id": "public_datasets/SMART-OM/extracted/SMART-OM/01. Normal/01. Unannotated/04. Right buccal mucosa/SMITA00212_R_RB.jpeg",
+  "saved_logit": -1.138671875,
+  "recomputed_logit": -0.8821,
+  "flagged": true,
+  "label": "normal",
+  "source": "SMART-OM"
+ },
+ {
+  "group": "True negative: benign lesion",
+  "n_group": 39,
+  "image_id": "public_datasets/SMART-OM/extracted/SMART-OM/02. Variation from normal/01. Unannotated/06. Lower lip/SMITA00018_R_LL.JPG",
+  "saved_logit": -9.125,
+  "recomputed_logit": -9.0979,
+  "flagged": false,
+  "label": "benign",
+  "source": "SMART-OM"
+ },
+ {
+  "group": "True negative: normal mucosa",
+  "n_group": 269,
+  "image_id": "public_datasets/SMART-OM/extracted/SMART-OM/01. Normal/01. Unannotated/07. Upper arch/SMITA00146_R_UA.jpeg",
+  "saved_logit": -10.0625,
+  "recomputed_logit": -10.0479,
+  "flagged": false,
+  "label": "normal",
+  "source": "SMART-OM"
+ }
+]
