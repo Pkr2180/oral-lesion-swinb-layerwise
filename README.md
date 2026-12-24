@@ -30,8 +30,8 @@ shared; only per-image model scores, indexed by number, are included.
 
 ## Not in this repository
 
-Clinical photographs, manuscript files, Word documents and model weights. The fine-tuned Swin-B weights will be
-archived on Zenodo with this release.
+Clinical photographs, manuscript files and Word documents. The fine-tuned Swin-B weights (348 MB) are attached to
+[release v1.0](https://github.com/Pkr2180/oral-lesion-swinb-layerwise/releases/tag/v1.0), with a loading example.
 
 ## Requirements
 
