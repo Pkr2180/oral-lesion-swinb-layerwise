@@ -1,5 +1,15 @@
 # Oral lesion detection from intraoral photographs: fine-tuned Swin-B and five annotation-free lesion-finding layers
 
+**Question.** Can AI find oral cancer and precancer lesions in mouth photographs from a new clinic?
+
+**Answer.** Partly. A fine-tuned Swin-B flagged 83 of 100 biopsy-proven lesions at a clinic it had never seen. The clinic set held only lesions, so false alarms there could not be measured. Scores on public data did not predict which model worked best.
+
+![Scatter plot of 23 models: public-data AUROC against the share of lesions flagged at the unseen clinic, showing little relation](docs/readme_figure.png)
+
+*Each dot is one model. Drawn by `docs/readme_figure.py` from `results/orallens_report/tables/T1_all_models.csv`.*
+
+[Project page](https://pkr2180.github.io/projects/oral-lesion-swinb-layerwise/) · [How to cite](CITATION.cff) · [More projects](https://pkr2180.github.io/projects/)
+
 Code and numeric results for the study that tested five lesion-finding layers, one at a time and each under a
 protocol dated before its round, against a fine-tuned Swin-B benchmark on biopsy-proven oral lesions.
 
